@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>BodyMetric - BMI Calculator</title>
+    <link rel="stylesheet" href="stylecalculator.css" />
+    <link rel="stylesheet" href="shared.css">
+</head>
+<body>
+    <header class="site-header">
+  <a class="site-brand" href="home.html">
+    <img src="assets/logo-bodymetric.png" alt="BodyMetric logo">
+    <span>BodyMetric</span>
+  </a>
+  <nav class="site-nav" aria-label="Navigasi utama">
+    <ul>
+      <li><a href="home.html">Home</a></li>
+      <li><a href="bmicalculator.html" class="active" aria-current="page">BMI Calculator</a></li>
+      <li><a href="tips.html">Tips</a></li>
+      <li><a href="bmigrade.html">BMI Grade</a></li>
+      <li><a href="about.html">About</a></li>
+    </ul>
+  </nav>
+</header>
+
+    <main class="hero">
+      <section class="hero-left">
+        <h2 class="eyebrow"><span>BMI</span> Calculator</h2>
+        <h1 class="title">Calculate Your Body<br/>Mass Index (BMI)</h1>
+        <p class="desc">
+          Masukkan berat badan dan tinggi badan kamu untuk<br />
+          mengetahui kategori BMI dan merekomendasikan kesehatan.
+        </p>
+
+      <div class="gender">
+        <button type="button" class="gender-item">
+        <span class="gender-circle">
+          <img src="assets/laki-laki.png" alt="Laki-laki" class="gender-img">
+        </span>
+          <span class="gender-label">Laki-laki</span>
+        </button>
+
+      <button type="button" class="gender-item">
+      <span class="gender-circle">
+        <img src="assets/perempuan.png" alt="Perempuan" class="gender-img">
+      </span>
+        <span class="gender-label">Perempuan</span>
+      </button>
+    </div>
+        <form class="form" onsubmit="return false;">
+          <div class="form-row">
+            <div class="field">
+              <label for="berat">Berat Badan (kg)</label>
+              <input type="number" id="berat" name="berat" />
+            </div>
+            <div class="field">
+              <label for="tinggi">Tinggi Badan (cm)</label>
+              <input type="number" id="tinggi" name="tinggi" />
+            </div>
+          </div>
+
+          <button type="submit" class="btn-primary">
+            <span>Hitung BMI</span>
+            <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M5 12h14M13 6l6 6-6 6"/>
+            </svg>
+          </button>
+        </form>
+      </section>
+
+      <!-- KANAN -->
+      <aside class="result-card">
+        <h3 class="result-title">Your BMI Results</h3>
+
+        <div class="ring">
+          <div class="ring-inner">
+            <strong>24.5</strong>
+            <span>kg/m²</span>
+          </div>
+        </div>
+
+        <div class="badge">Normal</div>
+
+        <div class="info-box">
+          <div class="info-col">
+            <span class="info-label">Kategori</span>
+            <strong class="info-value">Normal</strong>
+          </div>
+          <div class="info-col">
+            <span class="info-label">Rentang BMI</span>
+            <strong class="info-value">18,5 – 25,0</strong>
+          </div>
+        </div>
+
+        <p class="result-note">
+          Kamu berada dalam kategori berat badan<br />
+          normal. Pertahankan pola hidup sehat.
+        </p>
+      </aside>
+    </main>
+
+    <footer class="footer">
+        <div class="footer-top">
+            <div class="footer-brand">
+                <a href="home.html" class="footer-logo">
+                    <img src="assets/logo-bodymetric.png" alt="BodyMetric" class="footer-logo-img">
+                    <span>BodyMetric</span>
+                </a>
+                <p class="footer-desc">Ketahui kondisi badan kamu melalui<br>BodyMetric.</p>
+            </div>
+
+            <nav class="footer-nav">
+                <a href="home.html"         >Home</a>
+                <a href="bmicalculator.html">BMI Calculator</a>
+                <a href="tips.html"         >Tips</a>
+                <a href="bmigrade.html"     >BMI Grade</a>
+                <a href="about.html"        >About</a>
+            </nav>
+
+            <div class="footer-social">
+                <a href="#"><img src="assets/twitter.png" alt="Twitter"></a>
+                <a href="#"><img src="assets/phone.png" alt="Telepon"></a>
+                <a href="#"><img src="assets/instagram.png" alt="Instagram"></a>
+            </div>
+        </div>
+
+        <p class="footer-copy">© 2026 Proyek Pemrograman Web I - Kelompok 5</p>
+    </footer>
+
+</body>
+</html>
